@@ -367,6 +367,49 @@ AbTopicManager load.
 
 ---
 
+# crit によるコードレビュー
+
+[crit](https://github.com/tomasz-tomczyk/crit) は、AI エージェントの変更を Web ブラウザでレビューするローカルツール:
+
+- 行単位でコメント — エージェントがコメントを受け取り、返信する
+- AgenticBrowser が crit を起動し、レビュー結果をトピックに連携
+
+### セットアップ
+
+1. `crit` をインストールし、`PATH` を通す（例: `brew install crit`）
+2. **Settings...** ダイアログで **Use crit review** をチェック
+
+トピックの作業ディレクトリは git リポジトリである必要があります。
+
+---
+
+<!-- _class: content-image-right content-40 -->
+
+# レビューの開始
+
+1. エージェントのターン終了後、トピックを右クリック → **Review by crit**
+2. Web ブラウザで crit が開くので、変更行にコメントを追加
+3. **Finish Review** でレビューをエージェントに送信
+4. 再度コメントするか、問題なければ承認
+
+![w:640px](images/review-by-crit-menu.png)
+
+---
+
+<!-- _class: content-image -->
+
+<style scoped>
+p { margin: 0; }
+</style>
+
+# crit 上のコメントと返信
+
+エージェントがその場で返信し、変更は新しいラウンドとして表示されます。
+
+![h:545px](images/crit-codex-reply.png)
+
+---
+
 <!-- _class: section -->
 <!-- _paginate: false -->
 
@@ -466,6 +509,7 @@ Spec UI 以外にも、AgenticBrowser を利用する方法が2つあります:
 - **リッチなコンテキスト** — コードメンション、ドラッグ&ドロップ、スクリーンキャプチャ
 - **Human-in-the-Loop** — 会話の中で承認、割り込みダイアログなし
 - **ゴール駆動** — 完了条件を設定し、フックも指定可能
+- **ブラウザでのレビュー** — crit で変更にコメントし、エージェントが返信・修正
 - **拡張可能** — 最小限の設定でカスタム MCP サーバーやエージェントを追加
 
 ---

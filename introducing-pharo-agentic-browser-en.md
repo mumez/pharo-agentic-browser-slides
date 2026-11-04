@@ -367,6 +367,49 @@ Keeps the AI's view of the Tonel source in sync with whatever you change live in
 
 ---
 
+# Code Review with crit
+
+[crit](https://github.com/tomasz-tomczyk/crit) is a local tool for reviewing an AI agent's changes in the web browser:
+
+- Comment on specific lines — the agent receives the comments and replies to them
+- AgenticBrowser starts crit for you and feeds the review back to the topic
+
+### Setup
+
+1. Install `crit` and make sure it is on your `PATH` (e.g. `brew install crit`)
+2. Check **Use crit review** in the **Settings...** dialog
+
+The topic's working directory must be a git repository.
+
+---
+
+<!-- _class: content-image-right content-40 -->
+
+# Starting a Review
+
+1. When the agent's turn has ended, right-click the topic → **Review by crit**
+2. crit opens in the web browser — add comments to changed lines
+3. Press **Finish Review** — the review is sent to the agent
+4. Comment again, or approve when satisfied
+
+![w:640px](images/review-by-crit-menu.png)
+
+---
+
+<!-- _class: content-image -->
+
+<style scoped>
+p { margin: 0; }
+</style>
+
+# Comments and Replies in crit
+
+The agent replies in place, and its changes appear as a new review round.
+
+![h:545px](images/crit-codex-reply.png)
+
+---
+
 <!-- _class: section -->
 <!-- _paginate: false -->
 
@@ -466,6 +509,7 @@ Two more ways to work with AgenticBrowser, beyond the Spec UI:
 - **Rich context** — code mentions, drag-and-drop, screen captures
 - **Human-in-the-loop** — conversational approval, no interruption dialogs
 - **Goal-driven** — set completion conditions, hook into results
+- **Browser-based review** — comment on the agent's changes with crit; it replies and iterates
 - **Extensible** — custom MCP servers and agents with minimal configuration
 
 ---
