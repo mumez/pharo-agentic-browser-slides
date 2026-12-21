@@ -103,7 +103,7 @@ AI コーディングエージェント専用の GUI ツールが標準になり
 
 - **Claude Desktop** — ツール、MCP、ファイルアクセスを備えた GUI版Claude
 - **Codex App** — OpenAI の自律的なコーディング環境
-- **Cursor / Antigravity / Kiro** — AI ネイティブなエディタ
+- **Grok Build / Antigravity / Kiro** — AI ネイティブなエディタ
 
 これらのツールは、AI エージェントとやり取りする際の敷居を下げ、単純なチャットを超えたものになっています。
 
@@ -188,7 +188,7 @@ ACP 対応であれば、どのエージェントも利用可能 - プリセッ�
 | **Codex** | `npm install -g @agentclientprotocol/codex-acp` |
 | **Gemini CLI** | ACP 組み込み (`gemini --acp`) |
 | **Copilot CLI** | ACP 組み込み (`copilot --acp --stdio`) |
-| **Cursor CLI** | ACP 組み込み (`agent acp`) |
+| **Grok Build** | ACP 組み込み (`grok agent stdio`) |
 
 OpenCode、Kilo Code、Kiro CLI などにも対応
 

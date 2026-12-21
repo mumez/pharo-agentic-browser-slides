@@ -103,7 +103,7 @@ Dedicated GUI tools for AI coding agents are becoming standard:
 
 - **Claude Desktop** — Claude with tools, MCP, and file access
 - **Codex App** — OpenAI's autonomous coding environment
-- **Cursor / Antigravity / Kiro** — AI-native editors
+- **Grok Build / Antigravity / Kiro** — AI-native editors
 
 These tools lower the barrier for interacting with AI agents beyond simple chat.
 
@@ -188,7 +188,7 @@ Any ACP-compatible agent - preset list:
 | **Codex** | `npm install -g @agentclientprotocol/codex-acp` |
 | **Gemini CLI** | ACP built-in (`gemini --acp`) |
 | **Copilot CLI** | ACP built-in (`copilot --acp --stdio`) |
-| **Cursor CLI** | ACP built-in (`agent acp`) |
+| **Grok Build** | ACP built-in (`grok agent stdio`) |
 
 Also supported: OpenCode, Kilo Code, Kiro CLI and more 
 
