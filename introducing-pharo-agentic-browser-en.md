@@ -186,7 +186,7 @@ Any ACP-compatible agent - preset list:
 |-------|---------|
 | **Claude Code** | `npm install -g @agentclientprotocol/claude-agent-acp` |
 | **Codex** | `npm install -g @agentclientprotocol/codex-acp` |
-| **Gemini CLI** | ACP built-in (`gemini --acp`) |
+| **Antigravity CLI** | ACP built-in (`agy acp`) |
 | **Copilot CLI** | ACP built-in (`copilot --acp --stdio`) |
 | **Grok Build** | ACP built-in (`grok agent stdio`) |
 

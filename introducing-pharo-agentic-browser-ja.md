@@ -186,7 +186,7 @@ ACP 対応であれば、どのエージェントも利用可能 - プリセッ�
 |-------|---------|
 | **Claude Code** | `npm install -g @agentclientprotocol/claude-agent-acp` |
 | **Codex** | `npm install -g @agentclientprotocol/codex-acp` |
-| **Gemini CLI** | ACP 組み込み (`gemini --acp`) |
+| **Antigravity CLI** | ACP 組み込み (`agy acp`) |
 | **Copilot CLI** | ACP 組み込み (`copilot --acp --stdio`) |
 | **Grok Build** | ACP 組み込み (`grok agent stdio`) |
 
